@@ -1,0 +1,27 @@
+# Local Fabric workspace identity — never commit
+.fabric/config.json
+
+# Generated notebook copies (rendered from *.template.ipynb by init.sh)
+notebooks/**/examples/*.ipynb
+!notebooks/**/examples/*.template.ipynb
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/*.local.json
+
+# Claude Code local overrides
+.claude/settings.local.json
+
+# Claude Desktop MCP config — contains secrets when populated
+claude_desktop_config.json
+
+# Source archive of the knowledge base — already extracted to fabric-data-engineering/
+fabric-data-engineering-knowledge.zip

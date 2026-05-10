@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "fabric": {
+      "command": "npx",
+      "args": ["-y", "@azure/mcp@latest", "server", "start"],
+      "env": {
+        "AZURE_TENANT_ID": "<YOUR_TENANT_ID>",
+        "AZURE_CLIENT_ID": "<YOUR_SP_CLIENT_ID>",
+        "AZURE_CLIENT_SECRET": "<YOUR_SP_CLIENT_SECRET>"
+      }
+    }
+  }
+}

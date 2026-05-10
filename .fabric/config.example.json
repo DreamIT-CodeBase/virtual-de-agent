@@ -1,0 +1,44 @@
+{
+  "$schema": "./config.schema.json",
+  "tenant_id": "00000000-0000-0000-0000-000000000000",
+  "environments": {
+    "dev": {
+      "workspace_name": "<your dev workspace name>",
+      "workspace_id":   "00000000-0000-0000-0000-000000000000",
+      "lakehouses": {
+        "bronze": {
+          "name": "br_lk",
+          "id":   "00000000-0000-0000-0000-000000000000"
+        },
+        "silver": {
+          "name": "slv_lk",
+          "id":   "00000000-0000-0000-0000-000000000000"
+        },
+        "gold": {
+          "name": "gd_lk",
+          "id":   "00000000-0000-0000-0000-000000000000"
+        }
+      }
+    },
+    "staging": {
+      "workspace_name": "<your staging workspace name>",
+      "workspace_id":   "00000000-0000-0000-0000-000000000000",
+      "lakehouses": {
+        "bronze": { "name": "br_lk",  "id": "00000000-0000-0000-0000-000000000000" },
+        "silver": { "name": "slv_lk", "id": "00000000-0000-0000-0000-000000000000" },
+        "gold":   { "name": "gd_lk",  "id": "00000000-0000-0000-0000-000000000000" }
+      }
+    },
+    "prod": {
+      "workspace_name": "<your prod workspace name>",
+      "workspace_id":   "00000000-0000-0000-0000-000000000000",
+      "lakehouses": {
+        "bronze": { "name": "br_lk",  "id": "00000000-0000-0000-0000-000000000000" },
+        "silver": { "name": "slv_lk", "id": "00000000-0000-0000-0000-000000000000" },
+        "gold":   { "name": "gd_lk",  "id": "00000000-0000-0000-0000-000000000000" }
+      }
+    }
+  },
+  "onelake_host": "onelake.dfs.fabric.microsoft.com",
+  "default_runtime": "1.3"
+}

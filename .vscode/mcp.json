@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"fabric-mcp-server": {
+			"url": "https://api.fabric.microsoft.com/v1/mcp/core",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
